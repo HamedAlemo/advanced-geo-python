@@ -42,7 +42,7 @@ Draft Syllabus for the course:
 Assignments will be released on the Thursday of the week (with the exception of Assignment 1), and are due the following week at 11:59pm ET on Wednesday. For example, for the assignment that will be released during the 3rd week of the class the submission deadline is on Wednesday at 11:59 pm during the 4th week. 
 
 ## Final Project
-Final projects are due by 11:59 pm ET on Dec 13, 2026 (this won't be extended due to the grades deadline set by the University). There won't be a presentation needed for your projects. 
+Final projects are due by 11:59 pm ET on Dec 14, 2026 (this won't be extended due to the grades deadline set by the University). There won't be a presentation needed for your projects. 
 
 ## Engaged Hours
 
